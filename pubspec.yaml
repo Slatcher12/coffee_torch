@@ -1,0 +1,24 @@
+name: coffee_torch
+description: A Flutter plugin for controlling the device flashlight (torch).
+version: 0.1.0
+homepage: https://github.com/Slatcher12/coffee_torch
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.coffee_torch
+        pluginClass: CoffeeTorchPlugin
